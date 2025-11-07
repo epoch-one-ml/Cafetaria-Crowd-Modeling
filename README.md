@@ -1,47 +1,62 @@
-# Cafetaria-Crowd-Modeling
-Crowd prediction modeling is a proof-of-concept project that aims to categorize the cafeteria’s crowd level based on time and other contextual features. The goal is to help users understand whether it’s a convenient time to visit. While this may seem less important for senior students, who are already familiar with the peak hours, it can be useful for junior students, visitors, and anyone unfamiliar with the daily crowd pattern. More broadly, this type of model has practical value beyond the university setting. For example, knowing whether a restaurant is likely to be crowded at a specific time allows people to adjust their plans, saving both the customer’s time and the establishment’s service quality. This project serves as a small but meaningful demonstration of how AI can support decision-making and improve everyday convenience.
+# Cafeteria-Crowd-Modeling
+
+Crowd prediction modeling is a proof-of-concept project designed to categorize the cafeteria’s crowd level using time and other contextual features. The primary goal is to help users determine whether it is a convenient time to visit the cafeteria.
+
+While senior students may already know typical peak hours, this tool can be particularly helpful for **junior students**, **visitors**, or anyone unfamiliar with the daily crowd patterns. More broadly, such models have practical applications beyond the university environment. For example, knowing whether a restaurant is likely to be crowded at a specific time helps people adjust their plans—saving both the customer’s time and improving the establishment’s service quality.
+
+This project serves as a small but meaningful demonstration of how AI can enhance decision-making and improve everyday convenience.
+
+---
 
 ## Project Start
-11 November, 2025 
+**11 November, 2025**
+
+---
 
 ## Roadmap
-✅ Feasibility analyzed 
 
-✅ Project initialized 
+✅ **Feasibility analyzed**  
+✅ **Project initialized**  
 
-🔄 Member assignment (Tentative Deadline: 20th November)
+🔄 **Member assignment** *(Tentative Deadline: 20 November)*  
+🔄 **Dataset curation and iterative modeling** *(Tentative Deadline: End of Fall 25 Semester)*  
+🔄 **Final modeling** *(Tentative Deadline: Up to at most 5 days after the end of Fall 25 Semester)*  
+🔄 **Deployment** *(Optional)*  
 
-🔄 Dataset curation (Tentative Deadline: 10th December)
+---
 
-🔄 Modeling (Tentative Deadline: 30th December)
+## Dataset Collection Procedure
 
-🔄 Deployment (Tentative Deadline: 14th January)
+We identified the **numerical features** we are allowed to collect inside BRAC University, ensuring zero privacy concerns.
 
-## Dataset Collection Procedure 
-Identified numerical features we are allowed to collect inside BRAC University: 
+### **Time-based Features**
+- Hour of day  
+- Day of week  
+- Month  
+- Exam period or not  
+- Academic semester (Spring/Summer/Fall)  
 
-**Time-based features**
+### **Environmental Features**
+- Weather (temperature, rainfall, humidity)  
+- Special events on campus  
+- Holidays  
 
-Hour of day
+### **Target Variable**
+Crowd level categorized into:
+- **0 — Very few people**  
+- **1 — Light crowd**  
+- **2 — Busy**
 
-Day of week
+---
 
-Month
+## 🚫 Image-Based Limitation
 
-Exam period or not
+Capturing images without consent is strictly prohibited at BRAC University. Therefore, an image-based (vision) approach is **not feasible** for real-world deployment.
 
-Academic semester (Summer/Fall/Spring)
+However, generating **synthetic cafeteria images using AI** (e.g., Gemini Nanobanana) may be used purely for **proof-of-concept exploration** if needed.  
+Assigned members will collectively decide whether to incorporate this additional experimental track.
 
-**Environmental features**
-
-Weather (temperature, rainfall, humidity)
-
-Special events on campus
-
-Holidays
-
-**Target variable** 
-Very few people (0), Light crowd (1), Busy (2)
+---
 
 
 
